@@ -5,6 +5,38 @@ require_once 'header.php';
 
 $blogs = [
    [
+    'image' => 'images/irregular-periods-causes-and-treatment.jpg',
+    'category' => "Women's Health",
+    'date' => 'December 3, 2026',
+    'title' => 'Irregular Periods: Causes, Tests and Treatment That Actually Works',
+    'excerpt' => 'Why periods become irregular or stop, the twelve common causes, which tests find the reason, and the warning signs that need a doctor now.',
+    'slug' => 'blog/irregular-periods-causes-and-treatment',
+],
+[
+    'image' => 'images/laparoscopic-surgery-cost-in-chhattisgarh-2027.jpg',
+    'category' => 'Insurance & Cost',
+    'date' => 'December 3, 2026',
+    'title' => 'Laparoscopic Surgery Cost in Chhattisgarh in 2027: What You Actually Pay',
+    'excerpt' => 'What drives the cost, what packages exclude, Ayushman Bharat cover, insurance waiting periods, hidden charges and red flags in a quote.',
+    'slug' => 'blog/laparoscopic-surgery-cost-in-chhattisgarh-2027',
+],
+[
+    'image' => 'images/best-3d-laparoscopic-surgeon-in-chhattisgarh-2027.jpg',
+    'category' => 'Laparoscopy',
+    'date' => 'December 3, 2026',
+    'title' => 'Best 3D Laparoscopic Surgeon in Chhattisgarh in 2027: How to Choose',
+    'excerpt' => 'The training to verify, ten questions to ask, what the technology adds, what happens on the day, recovery and honest risks.',
+    'slug' => 'blog/best-3d-laparoscopic-surgeon-in-chhattisgarh-2027',
+],
+[
+    'image' => 'images/best-gynecologist-in-chhattisgarh-2027.jpg',
+    'category' => "Women's Health",
+    'date' => 'December 3, 2026',
+    'title' => 'Best Gynecologist in Chhattisgarh in 2027: The Complete Guide for Women',
+    'excerpt' => 'Qualifications explained, a seven-point checklist, city by city options, what things cost, free government schemes and red flags to watch for.',
+    'slug' => 'blog/best-gynecologist-in-chhattisgarh-2027',
+],
+   [
     'image' => 'images/Best%20Gynecologist%20in%20Chhattisgarh%20Dr%20Ankita.jpg',
     'category' => "Women's Health",
     'date' => 'November 14, 2026',
