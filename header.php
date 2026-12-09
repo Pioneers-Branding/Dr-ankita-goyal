@@ -13,6 +13,7 @@
     <meta name="description" content="Dr. Ankita Bansal Goyal is a skilled gynecologist specializing in advanced laparoscopic treatments for safe, precise women's care.">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="OOh7KQTnYd3GY3bWFcV9XZlMbbJdni7tE8CeNWLGpBs">
+    <meta name="google-site-verification" content="Vkr3OdAzZ0sRZFmcBG1NwsWmudlalfG54xsggWFk2EU" />
     <link rel="canonical" href="https://drankitalaparoscopy.in/">
 
     <!-- Fonts -->
